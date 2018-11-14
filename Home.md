@@ -42,7 +42,7 @@ C:\testfiles\file7_change_accessed_date.txt,0,2018-11-14 13:47:39.020319,2018-11
 
 path     : the path to the file 
 size     : the filesize in bytes
-created  : the creation date
+created  : the creation date (can be spoofed by malicious programs)
 modified : the date of the last modification (can be spoofed by malicious programs)
 accessed : the date of the last access (can be spoofed by malicious programs)
 hash     : a SHA256 hash of the data in the file - that cant be spoofed, You will spot changes for sure here
