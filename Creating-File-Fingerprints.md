@@ -1,6 +1,3 @@
-Wiki for Version V2.0.0 (work in progress) - not released now !
----------------------------------------------------------------
-
 Create Fingerprint for files : 
 ------------------------------
 fp_files.exe creates a csv file with the metadata for the selected files on Your harddisk. Each fingerprint result is completely indipendent from previouse fingerprints - the difference between two fingerprints need to be analyzed with another program.
