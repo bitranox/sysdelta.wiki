@@ -51,4 +51,4 @@ remark   : remark (this field is only used in diff files created by fp_files_dif
 
 ```
 
-Now You are already able to create file fingerprints before and after installing some software and track the changes between the csv files with some tools like Meld, FC, diff, etc. (take care for the ordering in the result file, use sorting for third party tools). But there is a better otion, using fp_files_diff.exe what will be explained later.
+Now You are already able to create file fingerprints before and after installing some software and track the changes between the csv files with some tools like Meld, FC, diff, etc. (take care for the ordering in the result file, use sorting for third party tools). But there is a better option, using fp_files_diff.exe what will be explained later.
