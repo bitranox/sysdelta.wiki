@@ -1,3 +1,3 @@
-test1
+[Creating File Fingerprints](https://github.com/bitranox/fingerprint/wiki/Creating-File-Fingerprints)
 
-test2
+[Comparing File Fingerprints](https://github.com/bitranox/fingerprint/wiki/Comparing-File-Fingerprints)
