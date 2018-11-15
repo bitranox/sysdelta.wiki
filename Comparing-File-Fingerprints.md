@@ -2,7 +2,7 @@ Comparing File Fingerprints :
 -----------------------------
 fp_files_diff.exe compares the data stored in two fingerprint csv files. The result is a csv File with all changes between the two fingerprints.
 
-A File will be considered as "CHANGED" if one of the following properties is changed : 
+A File will be considered as "CHANGED" if one of the following properties has been changed : 
 size, creation date, modified date, or the data (hash) of the file. A change of the last access date is not considered as a change.
 
 fp_files_diff.exe [commandline parameters]
