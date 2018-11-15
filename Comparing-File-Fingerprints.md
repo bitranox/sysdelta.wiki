@@ -56,12 +56,12 @@ path,size,created,modified,accessed,hash,change,remark
 .\testfiles\file8_deleted.txt,0,2018-11-14 22:49:05.223658,2018-11-14 22:49:05.213710,2018-11-14 22:49:05.213710,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,DELETED,
 
 path     : the path to the file 
-size     : the filesize in bytes
+size     : the filesize in bytes in fingerprint2
 created  : the creation date in fingerprint2
 modified : the date of the last modification in fingerprint2
 accessed : the date of the last access in fingerprint2
 hash     : a SHA256 hash of the data in fingerprint2
-change   : what has changed: ADDED, DELETED, CHANGED, CHANGED_SILENT (Data changed without updating the modified date)
+change   : what has changed from FP1 to FP2: ADDED, DELETED, CHANGED, CHANGED_SILENT (Data changed without updating the modified date)
 remark   : when CHANGED, a short explanation WHAT has changed between the two fingerprints
 
 ```
