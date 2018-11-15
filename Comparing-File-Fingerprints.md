@@ -62,7 +62,7 @@ modified : the date of the last modification in fingerprint2
 accessed : the date of the last access in fingerprint2
 hash     : a SHA256 hash of the data in fingerprint2
 change   : what has changed from FP1 to FP2: ADDED, DELETED, CHANGED, CHANGED_SILENT (Data changed without updating the modified date)
-remark   : when CHANGED, a short explanation WHAT has changed between the two fingerprints
+remark   : when CHANGED or CHANGED_SILENT, a short explanation WHAT has changed between the two fingerprints
 
 ```
 The diff files contains only the difference between the two fingerprints. Unchanged Files are not included.
