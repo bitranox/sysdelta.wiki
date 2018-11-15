@@ -55,5 +55,14 @@ path,size,created,modified,accessed,hash,change,remark
 .\testfiles\file6_change_modified_date.txt,0,2018-11-14 22:49:05.222659,2018-11-14 22:49:15.213710,2018-11-14 22:49:05.213710,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,CHANGED,modified changed from 2018-11-14 22:49:05.213710 to 2018-11-14 22:49:15.213710
 .\testfiles\file8_deleted.txt,0,2018-11-14 22:49:05.223658,2018-11-14 22:49:05.213710,2018-11-14 22:49:05.213710,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,DELETED,
 
+path     : the path to the file 
+size     : the filesize in bytes
+created  : the creation date in fingerprint2
+modified : the date of the last modification in fingerprint2
+accessed : the date of the last access in fingerprint2
+hash     : a SHA256 hash of the data in fingerprint2
+change   : what has changed: ADDED, DELETED, CHANGED, CHANGED_SILENT (Data changed without updating the modified date)
+remark   : when CHANGED, a short explanation WHAT has changed between the two fingerprints
+
 ```
 The diff files contains only the difference between the two fingerprints. Unchanged Files are not included.
