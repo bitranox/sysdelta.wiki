@@ -16,7 +16,7 @@ Commandline Parameters:
 fp_files_diff.exe [commandline parameters]
   --fp1=<filename>         # the fingerprint #1, e.g. c:\fingerprints\fp_files_1.csv
   --fp2=<filename>         # the fingerprint #2, e.g. c:\fingerprints\fp_files_2.csv
-  --resultfile=<filename>  # the resultfile, e.g. c:\fingerprint\fp_files_diff_1-2.csv
+  --f_output=<filename>    # the resultfile, e.g. c:\fingerprint\fp_files_diff_1-2.csv
                            # missing directories will be created, c:\fingerprint\fp_files_diff_1-2.log will be created
   --batchmode              # do not ask for missing or wrong parameters, but exit
 
