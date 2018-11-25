@@ -16,7 +16,7 @@ Commandline Parameters:
 
 fp_files.exe [commandline parameters]
   --fp_dir=<dirname>       # the directory to fingerprint, e.g. c:\windows or c:\
-  --resultfile=<filename>  # the resultfile, e.g. c:\fingerprint\fp_files_1.csv
+  --f_output=<filename>    # the resultfile, e.g. c:\fingerprint\fp_files_1.csv
                            # missing directories will be created, c:\fingerprint\fp_files_1.log will be created
   --batchmode              # do not ask for missing or wrong parameters, but exit
   --no_admin               # make it able to run without admin rights, not recommended You will miss a lot
