@@ -1,10 +1,10 @@
 Create Fingerprint for files : 
 ------------------------------
-fp_files.exe creates a csv file with the metadata for the selected files on Your harddisk. Each fingerprint result is completely indipendent from previouse fingerprints - the difference between two fingerprints need to be analyzed with another program.
+Fingerprint creates a csv file with the metadata for the selected files on Your harddisk. Each fingerprint result is completely indipendent from previouse fingerprints - the difference between two fingerprints need to be analyzed with another program.
 
 fp_files.exe needs to run with elevated rights (as Administrator) to get access to some files and directories, which would not be accessible otherwise. You can override this, but it is not recommended and only intended for testing.
 
-fp_files.exe [commandline parameters]
+fp.exe files [commandline parameters]
 
 If You do not pass any commandline parameter, fp_files will ask You for the directory to fingerprint (e.g. c:\, c:\windows) and the location of the results (e.g. c:\fingerprints\fp_files_1.csv)
 
@@ -13,8 +13,11 @@ fp_files.exe calculates a hash for each file, what can take a very long time, es
 Commandline Parameters: 
 
 ```
+fp.exe --version           # show the version
+fp.exe --help              # show the help
+fp.exe <command> --help    # show the help for a specific command
 
-fp_files.exe [commandline parameters]
+fp.exe files [commandline parameters]
   --fp_dir=<dirname>       # the directory to fingerprint, e.g. c:\windows or c:\
   --f_output=<filename>    # the resultfile, e.g. c:\fingerprint\fp_files_1.csv
                            # missing directories will be created, c:\fingerprint\fp_files_1.log will be created
