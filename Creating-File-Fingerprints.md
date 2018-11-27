@@ -19,7 +19,7 @@ fp.exe --version           # show the version
 fp.exe --help              # show the help
 fp.exe <command> --help    # show the help for a specific command
 
-fp.exe files [commandline parameters]
+fp.exe files [arguments and flags]
   --fp_dir=<dirname>       # the directory to fingerprint, e.g. c:\windows or c:\
   --f_output=<filename>    # the resultfile, e.g. c:\fingerprint\fp_files_1.csv
                            # missing directories will be created, c:\fingerprint\fp_files_1.log will be created
