@@ -4,7 +4,9 @@ Fingerprint creates a csv file with the metadata for the selected files on Your 
 
 For fingerprinting files, fp.exe needs to run with elevated rights (as Administrator) to get access to some files and directories, which would not be accessible otherwise. You can override this, but it is not recommended and only intended for testing.
 
-fp.exe files --fp_dir=dirname --f_output=filename [--batchmode --no_admin --no_hashing --no_mp]
+```
+fp.exe files --fp_dir=<dirname> --f_output=<filename> [--batchmode --no_admin --no_hashing --no_mp]
+```
 
 If You do not pass any commandline parameter, fp_files will ask You for the directory to fingerprint (e.g. c:\, c:\windows) and the location of the results (e.g. c:\fingerprints\fp_files_1.csv)
 
