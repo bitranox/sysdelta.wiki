@@ -1,6 +1,6 @@
 Create Fingerprint for files : 
 ------------------------------
-Fingerprint creates a csv file with the metadata for the selected files on Your harddisk. Each fingerprint result is completely indipendent from previouse fingerprints - the difference between two fingerprints need to be analyzed with another program.
+Fingerprint creates a csv file with the metadata for the selected files on Your harddisk. Each fingerprint result is completely indipendent from previouse fingerprints - the difference between two fingerprints need to be analyzed with another command or third party program.
 
 For fingerprinting files, fp.exe needs to run with elevated rights (as Administrator) to get access to some files and directories, which would not be accessible otherwise. You can override this, but it is not recommended and only intended for testing.
 
@@ -48,9 +48,9 @@ created  : the creation date (can be spoofed by malicious programs)
 modified : the date of the last modification (can be spoofed by malicious programs)
 accessed : the date of the last access (can be spoofed by malicious programs)
 hash     : a SHA256 hash of the data in the file - that cant be spoofed, You will spot changes for sure here
-change   : what has changed (this field is only used in diff files created by fp_files_diff.exe and described there)
-remark   : remark (this field is only used in diff files created by fp_files_diff.exe and described there)
+change   : what has changed (this field is only used in diff files created by fp.exe files_diff and described there)
+remark   : remark (this field is only used in diff files created by fp.exe files_diff and described there)
 
 ```
 
-Now You are already able to create file fingerprints before and after installing some software and track the changes between the csv files with some tools like Meld, FC, diff, etc. (take care for the ordering in the result file, use sorting for third party tools). But there is a better option, using fp_files_diff.exe what will be explained later.
+Now You are already able to create file fingerprints before and after installing some software and track the changes between the csv files with some tools like Meld, FC, diff, etc. (take care for the ordering in the result file, use sorting for third party tools). But there is a better option, using fp.exe files_diff what will be explained later.
