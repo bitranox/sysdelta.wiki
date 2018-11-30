@@ -53,8 +53,8 @@ HKLM\SAM\SAM\Domains\Account\Aliases\000003EB,2018-11-15 11:19:42.776310,,KEY,,,
 path       : the path of the key
 modified   : the date of the last modification (can be spoofed by malicious programs)
 value_name : the name of the registry value (empty if it is only a key)
-value_type : the type of the registry data  (empty if it is only a key)
-value      : the data
+value_type : the type of the registry data  ("KEY" if it is only a key)
+value      : the data (empty if it is only a key)
 change     : what has been changed (this field is only used in diff files created by fp.exe reg_diff and described there)
 remark     : remark (this field is only used in diff files created by fp.exe reg_diff and described there)
 
