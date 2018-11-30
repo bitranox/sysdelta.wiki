@@ -23,10 +23,11 @@ fp.exe reg [arguments and flags]
                                     # c:\fingerprint\fp_registry_1.log will be created
   --batchmode                       # do not ask for missing or wrong parameters, but exit
   --no_admin                        # make it able to run without admin rights, not recommended
-  --field_length_limit              # truncate data from registry, default set to maximum length of 
+  --field_length_limit=<int_value>  # truncate data from registry, default set to maximum length of 
                                     # a cell in excel (32767), but we can support much longer fields
   --do_not_delete_hive_copies       # do not delete the copies of registry hives
-  --reg_save_additional_parameters  # additional parameters to pass to "reg copy" e.g. "/reg:64" or "/reg:32"
+  --reg_save_additional_parameters=<str_parameter>  # additional parameters to pass 
+                                                    # to "reg copy" e.g. "/reg:64" or "/reg:32"
 
 ```
 
